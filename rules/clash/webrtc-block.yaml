@@ -1,0 +1,11 @@
+# webrtc-block (8 rules)
+# Generated from rules/surge/ for Clash / Mihomo (classical behavior)
+payload:
+  - PROTOCOL,STUN
+  - DOMAIN-SUFFIX,stun.l.google.com
+  - DOMAIN-SUFFIX,stun1.l.google.com
+  - DOMAIN-SUFFIX,stun2.l.google.com
+  - DOMAIN-SUFFIX,stun3.l.google.com
+  - DOMAIN-SUFFIX,stun4.l.google.com
+  - DOMAIN-SUFFIX,global.stun.twilio.com
+  - DOMAIN-KEYWORD,stun.

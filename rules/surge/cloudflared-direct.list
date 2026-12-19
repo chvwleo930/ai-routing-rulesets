@@ -1,0 +1,8 @@
+# cloudflared-direct.list (6 rules)
+# Generated for Surge / Shadowrocket / Stash RULE-SET
+PROCESS-NAME,cloudflared
+PROCESS-NAME,/opt/homebrew/bin/cloudflared
+DOMAIN-SUFFIX,argotunnel.com
+DOMAIN-SUFFIX,cfargotunnel.com
+IP-CIDR,198.41.192.0/24,no-resolve
+IP-CIDR,198.41.200.0/24,no-resolve
